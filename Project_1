@@ -1,0 +1,45 @@
+Problem: UAV Motion and Circular Orbit Control
+The UAV motion is described by
+[
+\begin{aligned}
+\dot x &=V\cos\theta,\
+\dot y &=V\sin\theta,\
+\dot\theta&=\omega.
+\end{aligned}
+]
+
+The control law is defined as
+[
+\omega=
+\begin{cases}
+k\left[
+-V\left(
+\frac{\sqrt{r^2-r_d^2-k_1^2}}{r}
+\right)-\dot r
+\right],
+& r\geq\sqrt{r_d^2-k_1^2},\[8pt]
+0,&r<\sqrt{r_d^2-k_1^2}.
+\end{cases}
+]
+
+Note: The expression above follows the control law in the assignment, with (k_1=12).
+
+The given parameters are
+[
+\begin{aligned}
+x(0)&=13\text{ m},\
+y(0)&=-2\text{ m},\
+\theta(0)&=\frac{5\pi}{4}\text{ rad},\
+r_d&=10\text{ m},\
+k&=0.2,\
+V&=1\text{ m/s}.
+\end{aligned}
+]
+
+The initial distance between the UAV and target is
+
+[
+r(0)=\sqrt{13^2+(-2)^2}
+=\sqrt{173}
+\approx13.153\text{ m}.
+]
