@@ -1,0 +1,11 @@
+Consider an unmanned aerial vehicle (UAV), moving in a planar space $\mathbb{R}^2$ with varying speed $v$, and having unicycle dynamics
+\begin{equation}
+\begin{aligned}
+\dot{x} &= v\cos\theta,\\
+\dot{y} &= v\sin\theta,\\
+\dot{v} &= u,\\
+\dot{\theta} &= \omega,
+\end{aligned}
+\end{equation}
+where $(x,y)$ represents the positional coordinates in the $\mathbb{R}^2$ plane, $v$ is the linear speed, $\theta\in[0,2\pi)$ is its heading angle, and $u,\omega\in\mathbb{R}$ are the linear and angular
+speed controllers, respectively.Our objective here is to make the UAV follow a circular trajectory having radius $r$ and center at the origin.
